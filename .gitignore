@@ -1,0 +1,11 @@
+artifacts/
+*.apk
+*.keystore
+*.p12
+*.dpapi
+local.properties
+.gradle/
+build/
+node_modules/
+*.jks
+*.env

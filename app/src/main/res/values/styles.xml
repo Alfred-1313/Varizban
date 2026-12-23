@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">واریزبان</string>
+    <style name="VarizTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">@font/vazir_regular</item>
+        <item name="android:windowBackground">#F5F6FA</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:statusBarColor">#F5F6FA</item>
+        <item name="android:colorAccent">#5144CC</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>
